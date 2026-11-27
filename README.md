@@ -33,4 +33,4 @@ DevOps & Tooling:      Git, Linux Environments, Virtual Environments (venv)
 
 - **Email:** [anuragkushwah6261@gmail.com](mailto:anuragkushwah6261@gmail.com)
 - **GitHub:** [@dev-x-infinite](https://github.com/dev-x-infinite)
-- **LinkedIn:** *[Add your LinkedIn URL here]*
+- **LinkedIn:** *https://www.linkedin.com/in/anurag-kushwah-764b1a163/*
